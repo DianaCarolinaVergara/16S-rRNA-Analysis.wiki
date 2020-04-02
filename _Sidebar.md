@@ -1,5 +1,5 @@
 1. Decompress your files 
-2. Demultiplex
+2. Import Data & Demultiplex
 3. Quality Filter analysis with DADA2.
 4. Features table construction
 5. Alpha-rarefaction plotting
