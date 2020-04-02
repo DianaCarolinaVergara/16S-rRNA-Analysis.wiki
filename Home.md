@@ -33,6 +33,8 @@ First, you need to check that you have:
 - [ ] Preferable start an interactive session or a job.
 
 
+![](https://qiime2.org/assets/img/q2cli.png)
+
 #### References
 https://s3-us-west-2.amazonaws.com/qiime2-workshops/fmt-cdiff/index.html#fmt-for-recurrent-clostridium-difficile-infection-tutorial
 
