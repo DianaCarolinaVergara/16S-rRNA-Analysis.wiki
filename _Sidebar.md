@@ -6,7 +6,9 @@
 6. Features table construction
 7. Alpha-rarefaction plotting
 8. Alpha-Beta diversity Analysis
+
    8.1 Alpha diversity
+
    8.2 Beta diversity
 9. Taxonomic classification
 10. Construct a phylogeny
